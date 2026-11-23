@@ -1,30 +1,24 @@
 package com.example.reservationapp;
 
-import android.content.Intent;
 import android.os.Bundle;
-import android.widget.LinearLayout;
 
+import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        EdgeToEdge.enable(this);
         setContentView(R.layout.activity_main);
-
-        LinearLayout computer = findViewById(R.id.computer);
-        LinearLayout phone = findViewById(R.id.phone);
-        LinearLayout printer = findViewById(R.id.printer);
-
-        computer.setOnClickListener(v -> openReservation("Computer"));
-        phone.setOnClickListener(v -> openReservation("Phone"));
-        printer.setOnClickListener(v -> openReservation("Printer"));
-    }
-
-    public void openReservation(String device) {
-        Intent intent = new Intent(this, ReservationActivity.class);
-        intent.putExtra("device", device);
-        startActivity(intent);
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
+            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+            return insets;
+        });
     }
 }
