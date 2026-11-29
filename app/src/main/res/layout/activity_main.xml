@@ -1,218 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:id="@+id/main"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="@color/background_colour"
-    tools:context=".MainActivity">
-
-    <androidx.appcompat.widget.Toolbar
-        android:id="@+id/toolbar"
-        android:layout_width="414dp"
-        android:layout_height="80dp"
-        android:background="@color/nevem"
-        android:minHeight="?attr/actionBarSize"
-        android:theme="?attr/actionBarTheme"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:title="Moj IT servis"
-        app:titleTextColor="#FFFFFF" />
-
-    <View
-        android:id="@+id/view"
-        android:layout_width="351dp"
-        android:layout_height="110dp"
-        android:layout_marginStart="32dp"
-        android:layout_marginTop="4dp"
-        android:background="@color/white"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/textView3" />
-
-    <View
-        android:id="@+id/view2"
-        android:layout_width="351dp"
-        android:layout_height="110dp"
-        android:layout_marginStart="32dp"
-        android:layout_marginTop="164dp"
-        android:background="@color/white"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/textView3" />
-
-    <View
-        android:id="@+id/view3"
-        android:layout_width="351dp"
-        android:layout_height="110dp"
-        android:layout_marginStart="32dp"
-        android:layout_marginTop="332dp"
-        android:background="@color/white"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/textView3" />
-
-    <View
-        android:id="@+id/view4"
-        android:layout_width="308dp"
-        android:layout_height="75dp"
-        android:layout_marginStart="44dp"
-        android:layout_marginTop="476dp"
-        android:background="#ebf1fe"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/textView3" />
-
-    <TextView
-        android:id="@+id/textView2"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="32dp"
-        android:layout_marginTop="28dp"
-        android:text="Izberite napravo"
-        android:textColorLink="#162645"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/toolbar" />
-
-    <TextView
-        android:id="@+id/textView13"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="56dp"
-        android:layout_marginTop="568dp"
-        android:text="Kako poteka rezervacija?"
-        android:textColorLink="#162645"
-        android:textSize="16sp"
-        android:textStyle="bold"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/toolbar" />
-
-    <TextView
-        android:id="@+id/textView6"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="164dp"
-        android:layout_marginTop="112dp"
-        android:text="Računalnik"
-        android:textColorLink="#162645"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/toolbar" />
-
-    <TextView
-        android:id="@+id/textView3"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="32dp"
-        android:layout_marginTop="4dp"
-        android:text="Za katero napravo rabite servis?"
-        android:textColorLink="#738099"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/textView2" />
-
-    <TextView
-        android:id="@+id/textView9"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="164dp"
-        android:layout_marginTop="88dp"
-        android:text="Diagnostika, popravilo ali nadgradnja"
-        android:textColorLink="#738099"
-        android:textSize="12sp"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/textView2" />
-
-    <TextView
-        android:id="@+id/textView14"
-        android:layout_width="279dp"
-        android:layout_height="29dp"
-        android:layout_marginStart="56dp"
-        android:layout_marginTop="540dp"
-        android:text="Izberite napravo, izpolnite obrazec in potrdite zahteve"
-        android:textColorLink="#738099"
-        android:textSize="12sp"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/textView2" />
-
-    <ImageButton
-        android:id="@+id/imageButton"
-        android:layout_width="109dp"
-        android:layout_height="75dp"
-        android:layout_marginTop="104dp"
-        android:layout_marginEnd="256dp"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/toolbar"
-        app:srcCompat="@drawable/ic_launcher_foreground" />
-
-    <ImageButton
-        android:id="@+id/imageButton2"
-        android:layout_width="109dp"
-        android:layout_height="75dp"
-        android:layout_marginTop="268dp"
-        android:layout_marginEnd="256dp"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/toolbar"
-        app:srcCompat="@drawable/ic_launcher_foreground" />
-
-    <ImageButton
-        android:id="@+id/imageButton3"
-        android:layout_width="109dp"
-        android:layout_height="75dp"
-        android:layout_marginTop="436dp"
-        android:layout_marginEnd="248dp"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/toolbar"
-        app:srcCompat="@drawable/ic_launcher_foreground" />
-
-    <TextView
-        android:id="@+id/textView7"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="164dp"
-        android:layout_marginTop="268dp"
-        android:text="Telefon"
-        android:textColorLink="#162645"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/toolbar" />
-
-    <TextView
-        android:id="@+id/textView8"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="168dp"
-        android:layout_marginTop="436dp"
-        android:text="Tiskalnik"
-        android:textColorLink="#162645"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/toolbar" />
-
-    <TextView
-        android:id="@+id/textView10"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="164dp"
-        android:layout_marginTop="248dp"
-        android:text="Pregled in odprava napak"
-        android:textColorLink="#738099"
-        android:textSize="12sp"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/textView2" />
-
-    <TextView
-        android:id="@+id/textView11"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="168dp"
-        android:layout_marginTop="416dp"
-        android:text="Pomoč pri tiskanju in vzdrževanju"
-        android:textColorLink="#738099"
-        android:textSize="12sp"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/textView2" />
-
-</androidx.constraintlayout.widget.ConstraintLayout>
+    android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/background_colour">
+    <View android:id="@+id/status_space" android:layout_width="match_parent" android:layout_height="0dp" android:background="@color/status_bar" android:importantForAccessibility="no"/>
+    <androidx.appcompat.widget.Toolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="56dp" android:background="@color/nevem" app:titleTextColor="@color/white" app:title="@string/home_title"/>
+    <ScrollView android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true" android:clipToPadding="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="22dp" android:paddingEnd="22dp" android:paddingTop="22dp" android:paddingBottom="24dp" android:focusableInTouchMode="true">
+            <TextView style="@style/SectionTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/choose_device" />
+            <TextView style="@style/SectionSubtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/choose_subtitle" />
+            <LinearLayout android:id="@+id/card_computer" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="104dp" android:layout_marginTop="24dp" android:orientation="horizontal" android:gravity="center_vertical" android:padding="14dp" android:background="@drawable/bg_card_click" android:clickable="true" android:focusable="true">
+                <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/image_computer" android:layout_width="76dp" android:layout_height="68dp" android:background="@drawable/bg_icon" android:foreground="?attr/selectableItemBackground" android:padding="16dp" android:scaleType="fitCenter" app:srcCompat="@drawable/ic_computer" android:contentDescription="@string/computer" android:clickable="true" android:focusable="true"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="14dp" android:orientation="vertical">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/computer" android:textColor="@color/text_primary" android:textStyle="bold" android:textSize="18sp"/>
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="@string/computer_description" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+                </LinearLayout>
+                <ImageView android:layout_width="20dp" android:layout_height="24dp" android:layout_marginStart="5dp" android:src="@drawable/ic_chevron" android:importantForAccessibility="no"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/card_phone" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="104dp" android:layout_marginTop="16dp" android:orientation="horizontal" android:gravity="center_vertical" android:padding="14dp" android:background="@drawable/bg_card_click" android:clickable="true" android:focusable="true">
+                <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/image_phone" android:layout_width="76dp" android:layout_height="68dp" android:background="@drawable/bg_icon" android:foreground="?attr/selectableItemBackground" android:padding="16dp" android:scaleType="fitCenter" app:srcCompat="@drawable/ic_phone" android:contentDescription="@string/phone" android:clickable="true" android:focusable="true"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="14dp" android:orientation="vertical">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/phone" android:textColor="@color/text_primary" android:textStyle="bold" android:textSize="18sp"/>
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="@string/phone_description" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+                </LinearLayout>
+                <ImageView android:layout_width="20dp" android:layout_height="24dp" android:layout_marginStart="5dp" android:src="@drawable/ic_chevron" android:importantForAccessibility="no"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/card_printer" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="104dp" android:layout_marginTop="16dp" android:orientation="horizontal" android:gravity="center_vertical" android:padding="14dp" android:background="@drawable/bg_card_click" android:clickable="true" android:focusable="true">
+                <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/image_printer" android:layout_width="76dp" android:layout_height="68dp" android:background="@drawable/bg_icon" android:foreground="?attr/selectableItemBackground" android:padding="16dp" android:scaleType="fitCenter" app:srcCompat="@drawable/ic_printer" android:contentDescription="@string/printer" android:clickable="true" android:focusable="true"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="14dp" android:orientation="vertical">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/printer" android:textColor="@color/text_primary" android:textStyle="bold" android:textSize="18sp"/>
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="@string/printer_description" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+                </LinearLayout>
+                <ImageView android:layout_width="20dp" android:layout_height="24dp" android:layout_marginStart="5dp" android:src="@drawable/ic_chevron" android:importantForAccessibility="no"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32dp" android:orientation="vertical" android:padding="15dp" android:background="@drawable/bg_note">
+                <TextView style="@style/NoteTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/how_title" />
+                <TextView style="@style/NoteText" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/how_text" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
