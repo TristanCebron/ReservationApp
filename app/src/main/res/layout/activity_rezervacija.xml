@@ -14,7 +14,7 @@
             <TextView style="@style/FieldLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/email_label" android:labelFor="@id/email"/>
             <EditText android:id="@+id/email" style="@style/FormField" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/email_hint" android:inputType="textEmailAddress" android:imeOptions="actionNext" android:singleLine="true" />
             <TextView style="@style/FieldLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/phone_label" android:labelFor="@id/phone"/>
-            <EditText android:id="@+id/phone" style="@style/FormField" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/phone_hint" android:inputType="phone" android:imeOptions="actionGo" android:singleLine="true" android:imeActionLabel="@string/dial" android:imeActionId="2"/>
+            <EditText android:id="@+id/phone" style="@style/FormField" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/phone_hint" android:inputType="phone" android:imeOptions="actionNext" android:singleLine="true"/>
             <TextView style="@style/FieldLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/service_label" android:labelFor="@id/service_spinner"/>
             <Spinner android:id="@+id/service_spinner" android:layout_width="match_parent" android:layout_height="48dp" android:background="@drawable/bg_field_click" android:spinnerMode="dropdown" android:popupBackground="@drawable/bg_card"/>
             <TextView style="@style/FieldLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/description_label" android:labelFor="@id/description"/>
@@ -47,6 +47,10 @@
                 <RadioButton android:id="@+id/radio_sms" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/contact_sms" android:textColor="@color/text_primary" android:buttonTint="@color/accent_blue"/>
             </RadioGroup>
             <androidx.appcompat.widget.AppCompatButton android:id="@+id/confirm_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:layout_marginTop="25dp" android:padding="10dp" android:background="@drawable/bg_button_click" app:backgroundTint="@null" android:text="@string/confirm_reservation" android:textColor="@color/white" android:textStyle="bold" android:textSize="14sp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp" android:orientation="vertical" android:padding="15dp" android:background="@drawable/bg_note">
+            <TextView style="@style/NoteTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/note_title" />
+            <TextView style="@style/NoteText" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/note_text" />
+            </LinearLayout>
         </LinearLayout>
     </ScrollView>
 </LinearLayout>
