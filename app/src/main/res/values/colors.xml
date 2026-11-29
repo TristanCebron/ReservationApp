@@ -1,7 +1,13 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="nevem">#2a3f6a</color>
-    <color name="background_colour">#f6f8fc</color>
+    <color name="nevem">#243B63</color>
+    <color name="status_bar">#192A45</color>
+    <color name="background_colour">#F5F6FB</color>
+    <color name="text_primary">#17263F</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="accent_blue">#3262BA</color>
+    <color name="icon_background">#E6ECFA</color>
+    <color name="note_background">#E8EEFC</color>
+    <color name="outline">#DFE4ED</color>
 </resources>
