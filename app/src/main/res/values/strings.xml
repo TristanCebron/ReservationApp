@@ -38,7 +38,6 @@
     <string name="contact_sms">SMS</string>
     <string name="confirm_reservation">CONFIRM RESERVATION</string>
     <string name="note_title">Note</string>
-    <string name="note_text">This is a demo reservation. No data is sent to a server.</string>
     <string name="error_required">This field is required.</string>
     <string name="error_date">Please choose a date.</string>
     <string name="error_past_date">The date cannot be in the past.</string>
@@ -49,7 +48,7 @@
     <string name="confirmation_message">%1$s • %2$s\n%3$s\n%4$s at %5$s\nContact method: %6$s\n%7$s\n\nConfirm your reservation?</string>
     <string name="confirm">CONFIRM</string>
     <string name="cancel">CANCEL</string>
-    <string name="success">Demo reservation successfully submitted!</string>
+    <string name="success">Reservation successfully submitted!</string>
     <string-array name="service_types">
         <item>Diagnostics</item>
         <item>Repair</item>
