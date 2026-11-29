@@ -1,3 +1,63 @@
 <resources>
     <string name="app_name">ReservationApp</string>
+    <string name="home_title">My IT service</string>
+    <string name="choose_device">Choose a device</string>
+    <string name="choose_subtitle">Which device needs servicing?</string>
+    <string name="computer">Computer</string>
+    <string name="phone">Phone</string>
+    <string name="printer">Printer</string>
+    <string name="computer_description">Diagnostics, repair or upgrade</string>
+    <string name="phone_description">Inspection and troubleshooting</string>
+    <string name="printer_description">Printing and maintenance support</string>
+    <string name="how_title">How does booking work?</string>
+    <string name="how_text">Choose a device, fill in the form and confirm your request.</string>
+    <string name="reservation_title">Reservation • %1$s</string>
+    <string name="back">Back</string>
+    <string name="contact_details">Contact details</string>
+    <string name="contact_subtitle">Enter your details to book an appointment.</string>
+    <string name="name_label">FULL NAME</string>
+    <string name="name_hint">e.g. Ana Novak</string>
+    <string name="email_label">EMAIL ADDRESS</string>
+    <string name="email_hint">ana.novak@example.si</string>
+    <string name="phone_label">PHONE</string>
+    <string name="phone_hint">031 555 123</string>
+    <string name="service_label">TYPE OF SERVICE</string>
+    <string name="description_label">ISSUE DESCRIPTION</string>
+    <string name="description_hint">Describe the issue with your device.</string>
+    <string name="continue_hint">Continue below: appointment and contact method.</string>
+    <string name="appointment">Appointment</string>
+    <string name="appointment_subtitle">Choose the date and time.</string>
+    <string name="date_label">DATE</string>
+    <string name="time_label">TIME</string>
+    <string name="choose_date">Select a date</string>
+    <string name="choose_time">Select a time</string>
+    <string name="contact_method">Contact method</string>
+    <string name="contact_method_subtitle">How should we contact you?</string>
+    <string name="contact_email">Email</string>
+    <string name="contact_call">Phone call</string>
+    <string name="contact_sms">SMS</string>
+    <string name="confirm_reservation">CONFIRM RESERVATION</string>
+    <string name="note_title">Note</string>
+    <string name="error_required">This field is required.</string>
+    <string name="error_email">Enter a valid email address.</string>
+    <string name="error_phone">Enter a valid phone number.</string>
+    <string name="error_date">Please choose a date.</string>
+    <string name="error_past_date">The date cannot be in the past.</string>
+    <string name="error_time">Please choose a time.</string>
+    <string name="error_contact">Please choose a contact method.</string>
+    <string name="contact_toast">Contact method: %1$s</string>
+    <string name="confirmation_title">Confirm request</string>
+    <string name="confirmation_message">%1$s • %2$s\n%3$s\n%4$s at %5$s\nContact method: %6$s\n%7$s\n\nConfirm your reservation?</string>
+    <string name="confirm">CONFIRM</string>
+    <string name="cancel">CANCEL</string>
+    <string name="ok">OK</string>
+    <string name="success">Reservation successfully submitted!</string>
+    <string name="dial">Dial</string>
+    <string name="error_dial">No dialer app is available.</string>
+    <string-array name="service_types">
+        <item>Diagnostics</item>
+        <item>Repair</item>
+        <item>Upgrade</item>
+        <item>Other</item>
+    </string-array>
 </resources>

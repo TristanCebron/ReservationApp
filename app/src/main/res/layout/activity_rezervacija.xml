@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/background_colour">
+    <View android:id="@+id/status_space" android:layout_width="match_parent" android:layout_height="0dp" android:background="@color/status_bar" android:importantForAccessibility="no"/>
+    <androidx.appcompat.widget.Toolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="56dp" android:background="@color/nevem" app:titleTextColor="@color/white" app:navigationIcon="@drawable/ic_back" app:navigationContentDescription="@string/back"/>
+    <ScrollView android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true" android:clipToPadding="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="22dp" android:paddingEnd="22dp" android:paddingTop="22dp" android:paddingBottom="24dp" android:focusableInTouchMode="true">
+            <TextView style="@style/SectionTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/contact_details" />
+            <TextView style="@style/SectionSubtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/contact_subtitle" />
+            <TextView style="@style/FieldLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/name_label" android:labelFor="@id/full_name"/>
+            <EditText android:id="@+id/full_name" style="@style/FormField" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/name_hint" android:inputType="textPersonName|textCapWords" android:imeOptions="actionNext" android:singleLine="true" />
+            <TextView style="@style/FieldLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/email_label" android:labelFor="@id/email"/>
+            <EditText android:id="@+id/email" style="@style/FormField" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/email_hint" android:inputType="textEmailAddress" android:imeOptions="actionNext" android:singleLine="true" />
+            <TextView style="@style/FieldLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/phone_label" android:labelFor="@id/phone"/>
+            <EditText android:id="@+id/phone" style="@style/FormField" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/phone_hint" android:inputType="phone" android:imeOptions="actionGo" android:singleLine="true" android:imeActionLabel="@string/dial" android:imeActionId="2"/>
+            <TextView style="@style/FieldLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/service_label" android:labelFor="@id/service_spinner"/>
+            <Spinner android:id="@+id/service_spinner" android:layout_width="match_parent" android:layout_height="48dp" android:background="@drawable/bg_field_click" android:spinnerMode="dropdown" android:popupBackground="@drawable/bg_card"/>
+            <TextView style="@style/FieldLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/description_label" android:labelFor="@id/description"/>
+            <EditText android:id="@+id/description" style="@style/FormField" android:layout_width="match_parent" android:layout_height="wrap_content" android:minLines="4" android:gravity="top|start" android:hint="@string/description_hint" android:inputType="textCapSentences|textAutoCorrect|textMultiLine"/>
+            <TextView style="@style/SectionSubtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/continue_hint" android:layout_marginTop="22dp"/>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="26dp" android:layout_marginBottom="24dp" android:background="@color/outline"/>
+            <TextView style="@style/SectionTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/appointment" />
+            <TextView style="@style/SectionSubtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/appointment_subtitle" />
+            <LinearLayout android:id="@+id/date_row" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="68dp" android:layout_marginTop="14dp" android:gravity="center_vertical" android:orientation="horizontal" android:padding="12dp" android:background="@drawable/bg_field_click" android:clickable="true" android:focusable="true">
+                <ImageView android:layout_width="30dp" android:layout_height="30dp" android:src="@drawable/ic_calendar" android:importantForAccessibility="no"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="14dp" android:orientation="vertical">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/date_label" android:textColor="@color/text_secondary" android:textSize="11sp"/>
+                    <TextView android:id="@+id/date_value" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="@string/choose_date" android:textColor="@color/text_primary" android:textSize="16sp" android:textStyle="bold"/>
+                </LinearLayout>
+                <ImageView android:layout_width="20dp" android:layout_height="24dp" android:src="@drawable/ic_chevron" android:importantForAccessibility="no"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/time_row" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="68dp" android:layout_marginTop="14dp" android:gravity="center_vertical" android:orientation="horizontal" android:padding="12dp" android:background="@drawable/bg_field_click" android:clickable="true" android:focusable="true">
+                <ImageView android:layout_width="30dp" android:layout_height="30dp" android:src="@drawable/ic_clock" android:importantForAccessibility="no"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="14dp" android:orientation="vertical">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/time_label" android:textColor="@color/text_secondary" android:textSize="11sp"/>
+                    <TextView android:id="@+id/time_value" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="@string/choose_time" android:textColor="@color/text_primary" android:textSize="16sp" android:textStyle="bold"/>
+                </LinearLayout>
+                <ImageView android:layout_width="20dp" android:layout_height="24dp" android:src="@drawable/ic_chevron" android:importantForAccessibility="no"/>
+            </LinearLayout>
+            <TextView style="@style/SectionTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/contact_method" android:layout_marginTop="26dp"/>
+            <TextView style="@style/SectionSubtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/contact_method_subtitle" />
+            <RadioGroup android:id="@+id/contact_group" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="vertical" android:background="@drawable/bg_card" android:padding="8dp">
+                <RadioButton android:id="@+id/radio_email" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/contact_email" android:textColor="@color/text_primary" android:buttonTint="@color/accent_blue"/>
+                <RadioButton android:id="@+id/radio_call" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/contact_call" android:textColor="@color/text_primary" android:buttonTint="@color/accent_blue"/>
+                <RadioButton android:id="@+id/radio_sms" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/contact_sms" android:textColor="@color/text_primary" android:buttonTint="@color/accent_blue"/>
+            </RadioGroup>
+            <androidx.appcompat.widget.AppCompatButton android:id="@+id/confirm_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:layout_marginTop="25dp" android:padding="10dp" android:background="@drawable/bg_button_click" app:backgroundTint="@null" android:text="@string/confirm_reservation" android:textColor="@color/white" android:textStyle="bold" android:textSize="14sp"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
