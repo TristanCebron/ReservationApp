@@ -101,6 +101,7 @@ The application operates locally without requiring an internet connection, exter
 
 ## Screenshots
 
+<img width="234" height="489" alt="Posnetek zaslona 2026-11-30 095704" src="https://github.com/user-attachments/assets/018ade4b-e596-4a51-bfd2-c3e7d82aa0ce" />
 <img width="233" height="487" alt="Posnetek zaslona 2026-11-30 095258" src="https://github.com/user-attachments/assets/82709af8-b0a1-462c-ba3f-760eccf6b6c3" />
 <img width="233" height="490" alt="Posnetek zaslona 2026-11-30 095207" src="https://github.com/user-attachments/assets/6b5c87fd-3dd8-491b-bb3a-80a55e73dd96" />
 <img width="235" height="489" alt="Posnetek zaslona 2026-11-30 095150" src="https://github.com/user-attachments/assets/d2b9d69e-bfdb-4b90-93a9-65b0da7230f5" />
